@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "Node16",
+    "lib": [
+      "DOM",
+      "ES2020"
+    ],
+    "strict": true,
+    "esModuleInterop": true,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "noImplicitAny": false,
+    "strictNullChecks": false,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "moduleResolution": "Node16",
+    "paths": {
+      "@/*": [
+        "src/*"
+      ],
+      "expo-router": [
+        "node_modules/expo-router"
+      ],
+      "expo-*": [
+        "node_modules/expo/*"
+      ]
+    },
+    "jsx": "react-jsx",
+    "jsxImportSource": "expo-router",
+    "baseUrl": ".",
+    "ignoreDeprecations": "6.0"
+  },
+  "include": [
+    "src",
+    "app",
+    "assets"
+  ],
+  "exclude": [
+    "node_modules",
+    "android",
+    "ios"
+  ],
+  "extends": "expo/tsconfig.base"
+}

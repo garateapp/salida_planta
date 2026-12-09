@@ -1,0 +1,62 @@
+{
+  "name": "salida-planta",
+  "version": "1.0.0",
+  "sdk": "58",
+  "expo": {
+    "name": "Salida de Planta",
+    "slug": "salida-planta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "jsEngine": "hermes",
+    "plugins": [
+      "expo-camera",
+      "expo-haptics",
+      "expo-audio"
+    ],
+    "expoRouter": {
+      "enabled": true
+    }
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/netinfo": "^12.0.1",
+    "@react-navigation/native": "^7.5.3",
+    "@types/react": "~19.3.0",
+    "axios": "^1.22.0",
+    "expo": "~58.1.1",
+    "expo-audio": "^58.0.12",
+    "expo-camera": "^58.0.14",
+    "expo-haptics": "^58.0.8",
+    "expo-router": "^58.0.35",
+    "expo-status-bar": "^58.0.6",
+    "expo-symbols": "^58.0.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "^5.11.1",
+    "react-native-screens": "~4.31.0",
+    "typescript": "~6.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "@types/react-native": "^0.73.0",
+    "typescript": "~6.0.3"
+  },
+  "type": "module"
+}

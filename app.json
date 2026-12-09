@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Salida de Planta",
+    "slug": "salida-planta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "jsEngine": "hermes",
+    "scheme": "salidaplanta",
+    "plugins": [
+      "expo-camera",
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permitir acceso a la cámara para escanear códigos QR."
+        }
+      ],
+      "expo-audio"
+    ],
+    "android": {
+      "package": "cl.garatehermanos.salidaplanta",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
+    },
+    "expoRouter": {
+      "enabled": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "76a1ad63-a667-4107-8b45-8ba8b384d5e3"
+      }
+    },
+    "owner": "calgreenex"
+  }
+}
