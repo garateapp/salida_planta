@@ -204,7 +204,7 @@ const HistoryScreen: React.FC = () => {
   const [historial, setHistorial] = useState<RegistroHistorial[]>([]);
   const [filtroEstado, setFiltroEstado] = useState<FiltroEstado>("todos");
   const [filtroQR, setFiltroQR] = useState<string>("");
-  [cargando, setCargando] = useState(true);
+  const [cargando, setCargando] = useState(true);
 
   const cargarHistorial = useCallback(async () => {
     try {

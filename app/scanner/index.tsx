@@ -146,6 +146,7 @@ const ScannerScreen: React.FC = () => {
       <CameraView
         style={styles.camera}
         ref={cameraRef}
+        facing="front"
         onBarcodeScanned={(scanningResult) => {
           procesarQR(scanningResult.data);
         }}
