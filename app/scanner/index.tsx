@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { useKeepAwake } from "expo-keep-awake";
 import {
   View,
   Text,
@@ -64,6 +65,7 @@ const styles = StyleSheet.create({
 });
 
 const ScannerScreen: React.FC = () => {
+  useKeepAwake();
   const router = useRouter();
   const cameraRef = useRef(null);
   const [tipoResultado, setTipoResultado] = useState<
@@ -179,7 +181,7 @@ const ScannerScreen: React.FC = () => {
           </View>
         </TouchableWithoutFeedback>
       </View>
-    </SafeAreaView>
+      </SafeAreaView>
   );
 };
 
